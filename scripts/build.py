@@ -202,10 +202,10 @@ k("guide.s2.a.b", "到模型厂商的开放平台注册并实名，创建一个 
   "Sign up and verify your identity on your model vendor's developer platform, create an API key, top up a small amount, then paste the key into Shangxian.")
 k("guide.s2.a.tip", "API Key 等同你的钱包：不要发给别人，不要截图分享。", "An API key is your wallet: never share it, never screenshot it.")
 k("guide.s2.b.h", "方式二 · 申请试用额度", "Option 2 · Apply for trial credit")
-k("guide.s2.b.b", "填一份申请表单，人工审核通过后由赞助池代付 token。名额有限。",
-  "Fill in the application form. Applications are reviewed by a human; once approved, the sponsorship pool pays for your tokens. Places are limited.")
+k("guide.s2.b.b", "填一份申请表单，人工审核通过后由Token赞助商代付 token。名额有限。",
+  "Fill in the application form. Applications are reviewed by a human; once approved, a token sponsor pays for your tokens. Places are limited.")
 k("guide.s2.btn", "填写申请表单", "Open the application form")
-k("guide.s2.todo", "（表单链接待补）", "(form link to be added)")
+k("guide.s2.todo", "（即将推出，敬请期待）", "(coming soon)")
 k("guide.s3.h", "第三步 · 在对话框中对话", "Step 3 · Chat in the agent dialog")
 k("guide.s3.b", "不管哪个场景，开口时说清三件事：给谁做（学段、学科或场合）、做什么、要到什么程度（篇幅、语气、格式）。先要初稿，再在初稿上改，不必重写要求。",
   "Whichever scenario you are in, say three things up front: who it is for (grade, subject or occasion), what to produce, and how far to go (length, tone, format). Ask for a first draft, then edit the draft — never rewrite the request from scratch.")
