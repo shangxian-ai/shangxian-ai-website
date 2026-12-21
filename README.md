@@ -11,7 +11,7 @@
 | `transparency.html` | 承诺（页面标题「我们的承诺」）：不做什么、钱从哪来、花到哪去、季度账本表（首期待发布）、赞助方式 |
 | `about.html` | FAQ（页面标题「常见问题」）：7 条问答在最前，其后是主体信息（澳门尚贤智启科技有限公司）、是什么、为什么免费、联系方式（地址 / 邮箱 / 小红书 / TikTok） |
 | `assets/shangxian-hero-en.png` · `.webp` | hero 插画（默认使用）：1200×900，webp 48KB（主图）+ png 763KB（回退）。旧的中文标注版 `shangxian-hero.png/.webp` 仍留在目录里，未被引用 |
-| `assets/style.css` | 全站样式（水墨 + 墨蓝 `#0F1C3F`，取自 shangxian-website） |
+| `assets/style.css` | 全站样式（参考 quseit-cn-website：冷调浅蓝中性色 + 宋体标题/无衬线正文 + 1px 线框 + 小圆角；主色保留深蓝 `#0F1C3F`） |
 | `assets/site.js` | `SX_CONFIG` + 三语词典 + 语言切换运行时（含 `data-i18n-alt` 图片 alt 三语） |
 | `scripts/build.py` | 生成 HTML 与 site.js 的构建脚本（文案都在这里改，繁体用 opencc 自动转） |
 

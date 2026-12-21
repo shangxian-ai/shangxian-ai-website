@@ -45,7 +45,7 @@ k("index.desc", "对老师免费的教学智能体，面向全球的老师。备
   "A teaching agent that is free for teachers worldwide. Lesson prep, grading and admin: the app is free, with no credits and no expiry; bring your own API key or apply for sponsored tokens.")
 k("home.eyebrow", "对老师免费 · 面向全球的老师", "Free for teachers · Worldwide")
 k("home.h1", "尚贤，教师专用智能体", "Shangxian — an agent built for teachers")
-k("home.slogan", "备课、批改、教务，付与智能体；省下的时光，还给老师。", "Lesson prep, grading and admin, handed to the agent; the hours you save, back to you.")
+k("home.slogan", "备课、批改、教务，交给它；省下的时间，还给老师。", "Lesson prep, grading and admin — hand them to the agent; the hours you save, back to you.")
 k("home.cta", "下载使用", "Download")
 k("hero.alt", "界面截图：尚贤智能体工作台，上方是「Hello, teacher! What would you like to do today?」与任务输入框，下方是场景标签（备课、作业与测评、写作助手、教材助手、教学评估）",
   "Screenshot of the Shangxian workspace: a \"Hello, teacher! What would you like to do today?\" prompt above a task input box and scenario tabs for course preparation, homework & assessment, writing assistant, textbook assistant and teaching evaluation")
