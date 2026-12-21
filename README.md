@@ -17,7 +17,7 @@
 
 ## 导航
 
-首页（`index.html`）· 教程（`guide.html`）· FAQ（`about.html`）。顶部导航、移动端菜单与页脚三处保持一致。
+首页（`index.html`）· 教程（`guide.html`）· FAQ（`about.html`）· 关于（外链 https://corp.shangxian.ai/ ，新窗口打开）。顶部导航、移动端菜单与页脚三处保持一致。
 
 ## 上线前要填（`assets/site.js` 顶部 `window.SX_CONFIG`）
 

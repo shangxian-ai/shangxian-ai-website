@@ -32,10 +32,6 @@ k("footer.tag", "对老师免费的教学智能体 — 面向全球的老师", "
 k("footer.company", "澳门尚贤智启科技有限公司", "Shangxian Zhiqi Technology Co., Ltd. (Macao)")
 k("footer.contact_label", "联系邮箱", "Contact")
 k("footer.address_label", "地址", "Address")
-k("footer.xhs_label", "小红书", "Xiaohongshu")
-k("footer.xhs_val", "尚贤智启", "尚贤智启")
-k("footer.tt_label", "TikTok", "TikTok")
-k("footer.tt_val", "ShangxianAI", "ShangxianAI")
 k("footer.todo", "（待填）", "(to be filled)")
 k("footer.rights", "© 2026 澳门尚贤智启科技有限公司", "© 2026 Shangxian Zhiqi Technology Co., Ltd. (Macao)")
 
@@ -52,7 +48,7 @@ k("hero.alt", "界面截图：尚贤智能体工作台，上方是「Hello, teac
 k("how.alt", "插画：一位老师坐在桌边，旁边是一张写着「Teaching Agent」「Free」的卡片，下方是备课、批改、教务三摞材料",
   "Illustration: a teacher at a desk beside a card reading Teaching Agent and Free, with stacks for Lesson Prep, Grading and Admin")
 k("home.scenes.kicker", "它帮老师做什么", "What it does")
-k("home.scenes.h2", "三件最耗时间的活", "Three tasks that eat the most time")
+k("home.scenes.h2", "备课、批改、教务", "Lesson prep, grading and admin")
 k("home.scene1.h", "备课与教案", "Lesson prep & plans")
 k("home.scene1.b", "说出学段、学科和课题，先出一版能改的教学设计：目标、重难点、教学环节、板书与作业。",
   "Say the grade, subject and topic. Get an editable first draft: objectives, key points, lesson flow, board plan and homework.")
@@ -268,29 +264,9 @@ k("ab.h1", "常见问题", "Frequently asked questions")
 k("ab.intro", "免费怎么算、数据去哪、怎么申请试用额度 —— 这里一次说清。", "How free works, where your data goes, how to apply for trial credit — answered here.")
 k("ab.vision", "AI 重构万物，老师本应走在时代前面，却常成为商业盈利的目标。尚贤智能体把备课、批改、教务交给 AI，不靠收割老师运转，让老师专注真正重要的事：教今天的学生与 AI 打交道。",
   "AI is reshaping everything. Teachers ought to be leading the way, yet they often end up as targets for commercial profit. Shangxian hands lesson prep, grading and admin to the AI agent and runs without making money off teachers, so teachers can focus on what really matters: teaching today's students how to engage with AI.")
-k("ab.who.h", "谁在做", "Who runs this")
-k("ab.who.b", "澳门尚贤智启科技有限公司。", "Shangxian Zhiqi Technology Co., Ltd. (Macao).")
-k("ab.what.h", "是什么", "What it is")
-k("ab.what.b", "尚贤智能体是一个给老师用的教学智能体：备课、批改、教务。对老师免费开放，面向全球，首站港澳；界面支持简体中文、繁体中文与英文。",
-  "Shangxian is a teaching agent for teachers: lesson prep, grading and admin. Free for teachers worldwide, starting with Hong Kong and Macao; the interface supports Simplified Chinese, Traditional Chinese and English.")
-k("ab.why.h", "为什么对老师免费", "Why it is free for teachers")
-k("ab.why.b", "应用本身对老师不收钱，也不设积分。token 由老师自带（BYOK），或由赞助池代付；教育机构的私有化部署为付费服务。",
-  "The app itself costs nothing for teachers and has no credits. Tokens are either brought by the teacher (BYOK) or paid by the sponsorship pool; private deployment for education institutions is a paid service.")
 k("ab.about.h", "关于尚贤智能体", "About Shangxian")
-k("ab.f1.q", "免费是真的免费吗？", "Is \"free\" really free?")
-k("ab.f1.a", "是 —— 对老师免费：应用不收钱，不设积分，没有到期日。token 按「自带 API Key」或「申请试用额度」两种方式解决。教育机构的私有化部署为付费服务（另行报价与签约），不影响老师个人使用。",
-  "Yes — free for teachers: the app charges nothing, has no credits, and never expires. Tokens go two ways: bring your own API key or apply for trial credit. Private deployment for education institutions is a paid service (quoted and contracted separately); it does not affect individual teachers' free use.")
-k("ab.f2.q", "为什么不设积分、也没有到期日？", "Why no credits and no expiry date?")
-k("ab.f2.a", "成本模型不同：应用不加价，token 由老师自付或赞助池代付。所以不需要用积分墙控制成本，也不需要一张逼你续费的时间表。",
-  "The cost model is different: no markup on the app, and tokens are paid by the teacher or by the sponsorship pool. So we need no credit wall to control cost — and no deadline to push you into renewing.")
-k("ab.f3.q", "我的数据会去哪里？", "Where does my data go?")
-k("ab.f3.a", "本站是静态介绍页，不收集你的信息。产品内的数据处理以产品中的说明为准。自带 API Key 时，请求直接发给你选的模型厂商。建议不要把学生的个人信息贴进任何 AI 工具。",
-  "This site is a static introduction page and collects nothing about you. Data handling inside the product is described in the product itself. With your own API key, requests go straight to the model vendor you chose. Please don't paste students' personal data into any AI tool.")
 k("ab.f4.q", "用哪一家模型？", "Which model do you use?")
 k("ab.f4.a", "自带 API Key 时，由你自己选；用试用额度的，由赞助池决定。", "With your own API key, you choose. With trial credit, the sponsorship pool decides.")
-k("ab.f5.q", "现在有真实用户的案例吗？", "Do you have real user cases yet?")
-k("ab.f5.a", "还没有可以公开的案例。我们不放编造的证言和数字 —— 产品可以当场下载试用，好用与否你自己判断。",
-  "Not yet — there are no public cases. We don't publish invented testimonials or numbers. The product can be downloaded and tried right now; judge it yourself.")
 k("ab.f6.q", "学校或科组想统一开通，怎么联系？", "Our school or department wants to roll it out — how do we reach you?")
 k("ab.f6.a", "写信到联系邮箱，注明学校、人数与需求。", "Write to the contact email with the school name, number of teachers and what you need.")
 k("ab.f7.q", "怎么申请试用额度？", "How do I apply for trial credit?")
@@ -312,7 +288,7 @@ for key, (zh, en) in T.items():
 CORP = "https://corp.shangxian.ai/"
 # (href, 文案键, 页面 id, 是否外链)
 NAV = [("index.html", "nav.home", "index", False), ("guide.html", "nav.guide", "guide", False),
-       ("about.html", "nav.faq", "about", False)]
+       ("about.html", "nav.faq", "about", False), (CORP, "nav.about", None, True)]
 TITLE = {"index": "index.title", "guide": "guide.title", "transparency": "tr.title", "about": "ab.title"}
 DESC = {"index": "index.desc", "guide": "guide.desc", "transparency": "tr.desc", "about": "ab.desc"}
 
@@ -469,10 +445,6 @@ def footer():
         '<span data-sx-email data-i18n="footer.todo">%s</span></p>\n'
         '        <p><span data-i18n="footer.address_label">%s</span>：'
         '<span data-sx-address data-i18n="footer.todo">%s</span></p>\n'
-        '        <p><span data-i18n="footer.xhs_label">%s</span>：'
-        '<span data-i18n="footer.xhs_val">%s</span></p>\n'
-        '        <p><span data-i18n="footer.tt_label">%s</span>：'
-        '<span data-i18n="footer.tt_val">%s</span></p>\n'
         '      </div>\n'
         '    </div>\n'
         '    <div class="footer-bottom">\n'
@@ -483,7 +455,6 @@ def footer():
     ) % (logo("logo-light"), Z["footer.tag"], footer_links(),
          Z["footer.company"], Z["footer.contact_label"], Z["footer.todo"],
          Z["footer.address_label"], Z["footer.todo"],
-         Z["footer.xhs_label"], Z["footer.xhs_val"], Z["footer.tt_label"], Z["footer.tt_val"],
          Z["footer.rights"])
 
 
@@ -829,28 +800,12 @@ def faq(n, anchor=None):
     )
 
 
-about_who_dd = (
-    '<p data-i18n="ab.who.b">%s</p>\n'
-    '        <dl class="kv">\n'
-    '          <div><dt data-i18n="footer.address_label">%s</dt>'
-    '<dd><span data-sx-address data-i18n="footer.todo">%s</span></dd></div>\n'
-    '          <div><dt data-i18n="footer.contact_label">%s</dt>'
-    '<dd><span data-sx-email data-i18n="footer.todo">%s</span></dd></div>\n'
-    '          <div><dt data-i18n="footer.xhs_label">%s</dt>'
-    '<dd><span data-i18n="footer.xhs_val">%s</span></dd></div>\n'
-    '          <div><dt data-i18n="footer.tt_label">%s</dt>'
-    '<dd><span data-i18n="footer.tt_val">%s</span></dd></div>\n'
-    '        </dl>'
-) % (Z["ab.who.b"], Z["footer.address_label"], Z["footer.todo"], Z["footer.contact_label"], Z["footer.todo"],
-     Z["footer.xhs_label"], Z["footer.xhs_val"], Z["footer.tt_label"], Z["footer.tt_val"])
-
 about_main = (
     '%s\n'
     '  <div class="container content">\n'
     '    <div class="faq">\n%s    </div>\n'
     '    <h2 class="sub-h" data-i18n="ab.about.h">%s</h2>\n'
     '    <p class="lead" data-i18n="ab.vision">%s</p>\n'
-    '    <dl class="rows">\n%s%s%s    </dl>\n'
     '    <div class="card cta-card fade-in-up">\n'
     '      <h2 class="sub-h" data-i18n="ab.contact.h">%s</h2>\n'
     '      <p data-i18n="ab.contact.b">%s</p>\n'
@@ -861,12 +816,9 @@ about_main = (
     '  </div>'
 ) % (
     page_head("ab.eyebrow", "ab.h1", "ab.intro"),
-    "".join(faq(i) for i in range(1, 8)) + faq(8, "deploy"),
+    "".join(faq(i) for i in (4, 6, 7)) + faq(8, "deploy"),
     Z["ab.about.h"],
     Z["ab.vision"],
-    row_card("ab.who.h", about_who_dd),
-    row_card("ab.what.h", '<p data-i18n="ab.what.b">%s</p>' % Z["ab.what.b"]),
-    row_card("ab.why.h", '<p data-i18n="ab.why.b">%s</p>' % Z["ab.why.b"]),
     Z["ab.contact.h"], Z["ab.contact.b"], Z["ab.contact.btn"], Z["ab.back"],
 )
 

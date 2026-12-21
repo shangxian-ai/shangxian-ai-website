@@ -220,7 +220,7 @@ html[lang="en"] .hero-title{font-size:clamp(1.9rem,3.2vw,2.8rem)}
 .page-head{padding:7.5rem 0 2.5rem;background:var(--surface);border-bottom:1px solid var(--line)}
 .page-head .sec-head{margin-bottom:0}
 .page-title{font-size:clamp(2rem,4vw,3rem)}
-.content{padding-bottom:4rem}
+.content{padding-top:2rem;padding-bottom:4rem}
 .rows{margin:0;display:grid;gap:1.25rem;padding-top:0}
 .row-card{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.6fr);gap:clamp(16px,3vw,40px);align-items:start}
 .row-card:hover{border-color:rgba(15,28,63,.3)}
