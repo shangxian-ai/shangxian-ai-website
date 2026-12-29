@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Build the Shangxian static site (index / guide / transparency / about) + assets."""
+"""Build the Sage static site (index / guide / transparency / about) + assets."""
 import json
 import pathlib
 from opencc import OpenCC
@@ -18,7 +18,7 @@ def k(key, zh, en):
 
 
 # ---------- 通用 ----------
-k("brand", "尚贤", "Shangxian")
+k("brand", "尚贤", "Sage")
 k("nav.home", "首页", "Home")
 k("nav.guide", "教程", "Guide")
 k("nav.promise", "承诺", "Promise")
@@ -29,22 +29,22 @@ k("nav.product", "下载使用", "Download")
 k("dl.windows", "Windows 版", "Windows")
 k("dl.mac", "Mac 版", "Mac")
 k("footer.tag", "对老师免费的教学智能体 — 面向全球的老师", "A teaching agent, free for teachers — worldwide")
-k("footer.company", "澳门尚贤智启科技有限公司", "Shangxian Zhiqi Technology Co., Ltd. (Macao)")
+k("footer.company", "澳门尚贤智启科技有限公司", "Sage Zhiqi Technology Co., Ltd. (Macao)")
 k("footer.contact_label", "联系邮箱", "Contact")
 k("footer.address_label", "地址", "Address")
 k("footer.todo", "（待填）", "(to be filled)")
-k("footer.rights", "© 2026 澳门尚贤智启科技有限公司", "© 2026 Shangxian Zhiqi Technology Co., Ltd. (Macao)")
+k("footer.rights", "© 2026 澳门尚贤智启科技有限公司", "© 2026 Sage Zhiqi Technology Co., Ltd. (Macao)")
 
 # ---------- index ----------
-k("index.title", "尚贤 — 对老师免费的教学智能体", "Shangxian — a teaching agent free for teachers")
+k("index.title", "尚贤 — 对老师免费的教学智能体", "Sage — a teaching agent free for teachers")
 k("index.desc", "对老师免费的教学智能体，面向全球的老师。备课、批改、教务：应用免费、不设积分、无到期；token 自带或由赞助池代付。",
   "A teaching agent that is free for teachers worldwide. Lesson prep, grading and admin: the app is free, with no credits and no expiry; bring your own API key or apply for sponsored tokens.")
 k("home.eyebrow", "对老师免费 · 面向全球的老师", "Free for teachers · Worldwide")
-k("home.h1", "尚贤，教师专用智能体", "Shangxian — an agent built for teachers")
+k("home.h1", "尚贤，教师专用智能体", "Sage — an agent built for teachers")
 k("home.slogan", "备课、批改、教务，交给它；省下的时间，还给老师。", "Lesson prep, grading and admin — hand them to the agent; the hours you save, back to you.")
 k("home.cta", "下载使用", "Download")
 k("hero.alt", "界面截图：尚贤智能体工作台，上方是「Hello, teacher! What would you like to do today?」与任务输入框，下方是场景标签（备课、作业与测评、写作助手、教材助手、教学评估）",
-  "Screenshot of the Shangxian workspace: a \"Hello, teacher! What would you like to do today?\" prompt above a task input box and scenario tabs for course preparation, homework & assessment, writing assistant, textbook assistant and teaching evaluation")
+  "Screenshot of the Sage workspace: a \"Hello, teacher! What would you like to do today?\" prompt above a task input box and scenario tabs for course preparation, homework & assessment, writing assistant, textbook assistant and teaching evaluation")
 k("how.alt", "插画：一位老师坐在桌边，旁边是一张写着「Teaching Agent」「Free」的卡片，下方是备课、批改、教务三摞材料",
   "Illustration: a teacher at a desk beside a card reading Teaching Agent and Free, with stacks for Lesson Prep, Grading and Admin")
 k("home.scenes.kicker", "它帮老师做什么", "What it does")
@@ -62,7 +62,7 @@ k("home.scenes.note", "AI 写的都是草稿：老师核对修改后再用；批
   "AI output is a draft — teachers review and edit it before use. Grading output is advisory only and never a student's final assessment.")
 k("home.how.kicker", "如何使用", "How to use")
 k("home.how.h2", "三步用上尚贤智能体", "Three steps to get started")
-k("home.how.1h", "第一步 · 安装尚贤智能体", "Step 1 · Install Shangxian")
+k("home.how.1h", "第一步 · 安装尚贤智能体", "Step 1 · Install Sage")
 k("home.how.1b", "从入口打开，按页面提示注册并登录。", "Open the entry and sign up or sign in as prompted.")
 k("home.how.2h", "第二步 · 设置 LLM API Key", "Step 2 · Set your LLM API key")
 k("home.how.2b", "填入你自己的模型 API Key；还没有？可以先申请试用额度。",
@@ -188,18 +188,18 @@ _unknown = [s[0] for s in SKILLS if s[0] not in _EDU]
 assert not _unknown, "skill not in education category: %s" % _unknown
 
 # ---------- guide ----------
-k("guide.title", "使用教程 — 尚贤", "Guide — Shangxian")
-k("guide.desc", "三步用上尚贤智能体：安装、设置 LLM API Key、在对话框中对话。", "Three steps to using Shangxian: install, set your LLM API key, and chat with the agent.")
+k("guide.title", "使用教程 — 尚贤", "Guide — Sage")
+k("guide.desc", "三步用上尚贤智能体：安装、设置 LLM API Key、在对话框中对话。", "Three steps to using Sage: install, set your LLM API key, and chat with the agent.")
 k("guide.eyebrow", "使用教程", "Guide")
 k("guide.h1", "三步用上尚贤智能体", "Use it in three steps")
 k("guide.intro", "对老师免费。安装、设置 LLM API Key、开始对话 —— 三步用上尚贤智能体。", "Free for teachers. Install, set your LLM API key, and start talking — three steps.")
-k("guide.s1.h", "第一步 · 安装尚贤智能体", "Step 1 · Install Shangxian")
-k("guide.s1.b", "点导航栏的「下载使用」，选择 Windows 或 Mac 版本下载安装；打开尚贤智能体后登录。", "Click “Download” in the navigation bar, choose the Windows or Mac version, install it, then open Shangxian and sign in.")
+k("guide.s1.h", "第一步 · 安装尚贤智能体", "Step 1 · Install Sage")
+k("guide.s1.b", "点导航栏的「下载使用」，选择 Windows 或 Mac 版本下载安装；打开尚贤智能体后登录。", "Click “Download” in the navigation bar, choose the Windows or Mac version, install it, then open Sage and sign in.")
 k("guide.s2.h", "第二步 · 设置 LLM API Key", "Step 2 · Set your LLM API Key")
 k("guide.s2.b", "两种方式，任选其一。", "Two options — pick one.")
 k("guide.s2.a.h", "方式一 · 自带 API Key（BYOK）", "Option 1 · Bring your own API key (BYOK)")
 k("guide.s2.a.b", "到模型厂商的开放平台注册并实名，创建一个 API Key，充少量费用，然后把 Key 填进尚贤智能体。",
-  "Sign up and verify your identity on your model vendor's developer platform, create an API key, top up a small amount, then paste the key into Shangxian.")
+  "Sign up and verify your identity on your model vendor's developer platform, create an API key, top up a small amount, then paste the key into Sage.")
 k("guide.s2.a.tip", "API Key 等同你的钱包：不要发给别人，不要截图分享。", "An API key is your wallet: never share it, never screenshot it.")
 k("guide.s2.b.h", "方式二 · 申请试用额度", "Option 2 · Apply for trial credit")
 k("guide.s2.b.b", "填一份申请表单，人工审核通过后由Token赞助商代付 token。名额有限。",
@@ -228,8 +228,8 @@ k("guide.s4.4", "不要把 API Key 发给别人。", "Never share your API key w
 k("guide.next.link", "还有问题？看 FAQ →", "More questions? Read the FAQ →")
 
 # ---------- transparency ----------
-k("tr.title", "承诺 — 尚贤", "Our promise — Shangxian")
-k("tr.desc", "尚贤智能体的承诺：不卖课、不导流、不卖数据；钱从哪来、花到哪去，账本按季度公开。", "Shangxian's promise: no course sales, no lead-gen, no selling data; where the money comes from, where it goes, and a quarterly open ledger.")
+k("tr.title", "承诺 — 尚贤", "Our promise — Sage")
+k("tr.desc", "尚贤智能体的承诺：不卖课、不导流、不卖数据；钱从哪来、花到哪去，账本按季度公开。", "Sage's promise: no course sales, no lead-gen, no selling data; where the money comes from, where it goes, and a quarterly open ledger.")
 k("tr.eyebrow", "承诺", "Promise")
 k("tr.h1", "我们的承诺", "Our promise")
 k("tr.intro", "三件事公开：钱从哪来、花到哪去、用量是多少。", "Three things in the open: where money comes from, where it goes, and how much is used.")
@@ -257,14 +257,14 @@ k("tr.c.btn", "写信给我们", "Write to us")
 k("tr.back", "回首页 →", "Back to home →")
 
 # ---------- about ----------
-k("ab.title", "FAQ — 尚贤", "FAQ — Shangxian")
-k("ab.desc", "尚贤智能体常见问题：免费怎么算、数据去哪、用哪一家模型、怎么申请试用额度。", "Shangxian FAQ: how free works, where your data goes, which models are used, and how to apply for trial credit.")
+k("ab.title", "FAQ — 尚贤", "FAQ — Sage")
+k("ab.desc", "尚贤智能体常见问题：免费怎么算、数据去哪、用哪一家模型、怎么申请试用额度。", "Sage FAQ: how free works, where your data goes, which models are used, and how to apply for trial credit.")
 k("ab.eyebrow", "FAQ", "FAQ")
 k("ab.h1", "常见问题", "Frequently asked questions")
 k("ab.intro", "免费怎么算、数据去哪、怎么申请试用额度 —— 这里一次说清。", "How free works, where your data goes, how to apply for trial credit — answered here.")
 k("ab.vision", "AI 重构万物，老师本应走在时代前面，却常成为商业盈利的目标。尚贤智能体把备课、批改、教务交给 AI，不靠收割老师运转，让老师专注真正重要的事：教今天的学生与 AI 打交道。",
-  "AI is reshaping everything. Teachers ought to be leading the way, yet they often end up as targets for commercial profit. Shangxian hands lesson prep, grading and admin to the AI agent and runs without making money off teachers, so teachers can focus on what really matters: teaching today's students how to engage with AI.")
-k("ab.about.h", "关于尚贤智能体", "About Shangxian")
+  "AI is reshaping everything. Teachers ought to be leading the way, yet they often end up as targets for commercial profit. Sage hands lesson prep, grading and admin to the AI agent and runs without making money off teachers, so teachers can focus on what really matters: teaching today's students how to engage with AI.")
+k("ab.about.h", "关于尚贤智能体", "About Sage")
 k("ab.f4.q", "用哪一家模型？", "Which model do you use?")
 k("ab.f4.a", "自带 API Key 时，由你自己选；用试用额度的，由赞助池决定。", "With your own API key, you choose. With trial credit, the sponsorship pool decides.")
 k("ab.f6.q", "学校或科组想统一开通，怎么联系？", "Our school or department wants to roll it out — how do we reach you?")
