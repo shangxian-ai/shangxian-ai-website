@@ -29,11 +29,11 @@ k("nav.product", "下载使用", "Download")
 k("dl.windows", "Windows 版", "Windows")
 k("dl.mac", "Mac 版", "Mac")
 k("footer.tag", "对老师免费的教学智能体 — 面向全球的老师", "A teaching agent, free for teachers — worldwide")
-k("footer.company", "澳门尚贤智启科技有限公司", "Sage Zhiqi Technology Co., Ltd. (Macao)")
+k("footer.company", "澳门尚贤智启科技有限公司", "Shangxian Zhiqi Technology Co., Ltd. (Macao)")
 k("footer.contact_label", "联系邮箱", "Contact")
 k("footer.address_label", "地址", "Address")
 k("footer.todo", "（待填）", "(to be filled)")
-k("footer.rights", "© 2026 澳门尚贤智启科技有限公司", "© 2026 Sage Zhiqi Technology Co., Ltd. (Macao)")
+k("footer.rights", "© 2026 澳门尚贤智启科技有限公司", "© 2026 Shangxian Zhiqi Technology Co., Ltd. (Macao)")
 
 # ---------- index ----------
 k("index.title", "尚贤 — 对老师免费的教学智能体", "Sage — a teaching agent free for teachers")
