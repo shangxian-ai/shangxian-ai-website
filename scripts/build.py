@@ -9,6 +9,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 (ROOT / "assets").mkdir(exist_ok=True)
 
 PRODUCT = "https://enterprise.quseit.com/"
+WIN_URL = "https://quseit.aipy.org/shangxian/1.3.5/win-setup.exe"
+MAC_URL = "https://quseit.aipy.org/shangxian/1.3.5/mac-arm64.dmg"
 
 T = {}
 
@@ -43,6 +45,7 @@ k("home.eyebrow", "对老师免费 · 面向全球的老师", "Free for teachers
 k("home.h1", "尚贤，教师专用智能体", "Sage — an agent built for teachers")
 k("home.slogan", "备课、批改、教务，交给它；省下的时间，还给老师。", "Lesson prep, grading and admin — hand them to the agent; the hours you save, back to you.")
 k("home.cta", "下载使用", "Download")
+k("home.credit", "与优趣天下企业智能体联合打造", "Built with Quseit Enterprise Agent")
 k("hero.alt", "界面截图：尚贤智能体工作台，上方是「Hello, teacher! What would you like to do today?」与任务输入框，下方是场景标签（备课、作业与测评、写作助手、教材助手、教学评估）",
   "Screenshot of the Sage workspace: a \"Hello, teacher! What would you like to do today?\" prompt above a task input box and scenario tabs for course preparation, homework & assessment, writing assistant, textbook assistant and teaching evaluation")
 k("how.alt", "插画：一位老师坐在桌边，旁边是一张写着「Teaching Agent」「Free」的卡片，下方是备课、批改、教务三摞材料",
@@ -381,10 +384,10 @@ def dl_menu(btn_cls, key="nav.product", wrap_cls=""):
         '<span class="%s">'
         '<button type="button" class="%s" data-i18n="%s">%s</button>'
         '<span class="dl-panel" role="menu">'
-        '<a role="menuitem" href="#" class="dl-item">' + ICON_WIN + '<span data-i18n="dl.windows">%s</span></a>'
-        '<a role="menuitem" href="#" class="dl-item">' + ICON_MAC + '<span data-i18n="dl.mac">%s</span></a>'
+        '<a role="menuitem" href="%s" class="dl-item">' + ICON_WIN + '<span data-i18n="dl.windows">%s</span></a>'
+        '<a role="menuitem" href="%s" class="dl-item">' + ICON_MAC + '<span data-i18n="dl.mac">%s</span></a>'
         '</span></span>'
-    ) % (cls, btn_cls, key, Z[key], Z["dl.windows"], Z["dl.mac"])
+    ) % (cls, btn_cls, key, Z[key], WIN_URL, Z["dl.windows"], MAC_URL, Z["dl.mac"])
 
 
 def header(active):
@@ -607,6 +610,7 @@ index_main = (
     '      <figure class="hero-art fade-in-up">\n'
     '        <img src="assets/dashboard.png" width="1879" height="1212" alt="%s" data-i18n-alt="hero.alt" decoding="async" fetchpriority="high">\n'
     '      </figure>\n'
+    '      <p class="hero-credit fade-in-up"><a href="https://enterprise.quseit.com/?from=shangxian" target="_blank" rel="noopener"><img src="https://enterprise.quseit.com/logo.svg" alt="" width="16" height="16" loading="lazy" decoding="async"><span data-i18n="home.credit">%s</span><span class="sr-only" data-i18n="nav.ext">%s</span></a></p>\n'
     '    </div>\n'
     '    <div class="hero-decoration" aria-hidden="true"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">'
     '<path d="M20,50 Q50,20 80,50 T20,50" fill="none" stroke="#0F1C3F" stroke-width="2" stroke-dasharray="5,3"/></svg></div>\n'
@@ -677,6 +681,7 @@ index_main = (
 ) % (
     Z["home.eyebrow"], Z["home.h1"], Z["home.slogan"], dl_menu("btn btn-primary", "home.cta"),
     Z["hero.alt"],
+    Z["home.credit"], Z["nav.ext"],
     sec_head("home.scenes.kicker", "home.scenes.h2", "scenes-h"),
     "".join(numbered_card("0%d" % i, name, "home.scene%d.h" % i, "home.scene%d.b" % i)
             for i, name in ((1, "prep"), (2, "grade"), (3, "admin"))),

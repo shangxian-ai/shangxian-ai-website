@@ -140,6 +140,10 @@ html[lang="en"] .hero-title{font-size:clamp(1.9rem,3.2vw,2.8rem)}
   box-shadow:0 2px 4px rgba(15,28,63,.05),0 30px 60px -24px rgba(15,28,63,.18);width:100%;max-width:880px}
 .hero-art picture{display:block}
 .hero-art img{display:block;width:100%;height:auto}
+.hero-credit{display:flex;justify-content:center;margin:14px 0 0;font-size:13px;color:var(--text-muted);letter-spacing:.02em}
+.hero-credit a{display:inline-flex;align-items:center;gap:8px;color:inherit;text-decoration:none;border-bottom:1px solid transparent;padding-bottom:1px}
+.hero-credit a:hover{color:var(--ink-primary);border-bottom-color:var(--line)}
+.hero-credit img{height:16px;width:auto;opacity:.75}
 
 /* ---------- 如何使用 ---------- */
 .how-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4.5vw,56px);align-items:center;padding-top:0}
